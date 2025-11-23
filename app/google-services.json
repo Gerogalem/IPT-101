@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176994055170",
+    "project_id": "jg-ipt",
+    "storage_bucket": "jg-ipt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176994055170:android:c9a1a116228809d610631b",
+        "android_client_info": {
+          "package_name": "com.example.jg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAixRXKezOkh4Q4VORFx-aeDWOI4R8YFQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
